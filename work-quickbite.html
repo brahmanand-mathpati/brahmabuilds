@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study — QuickBite Analytics Platform</title>
+<meta name="description" content="A working data platform that takes food-delivery events all the way to an AI assistant that answers manager questions in plain English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/work.css">
+</head>
+<body>
+<div class="pf" data-theme="dark" id="pf" style="width:100%;min-height:100vh">
+
+<header style="border-bottom:1px solid var(--line)">
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px">
+<a href="index.html" aria-label="BrahmaBuilds home" style="display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:20px;letter-spacing:-.03em;text-decoration:none"><svg width="30" height="30" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="3" style="stroke:#64C9D7" stroke-width="1.5"></rect><path d="M13 9v22M13 9h10v11M13 20h12v11H13M23 20H13" style="stroke:var(--text)" stroke-width="1.6" stroke-linejoin="round"></path><circle cx="13" cy="9" r="2.2" style="fill:#64C9D7"></circle><circle cx="25" cy="20" r="2.2" style="fill:#64C9D7"></circle><circle cx="23" cy="9" r="2.2" style="fill:#64C9D7"></circle><circle cx="25" cy="31" r="2.2" style="fill:#64C9D7"></circle><circle cx="13" cy="20" r="2.6" style="fill:var(--text)"></circle></svg><span style="font-family:Orbitron,sans-serif;font-weight:700;font-size:16px;letter-spacing:.06em;text-transform:uppercase">brahma<span style="color:#64C9D7">builds</span></span></a>
+<div style="display:flex;align-items:center;gap:24px">
+<a href="index.html" class="mono" style="text-decoration:none">← All work</a>
+<button type="button" id="themeToggle" aria-label="Switch to light mode" style="display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--text);cursor:pointer">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"></path></svg>
+</button>
+</div>
+</div>
+</header>
+
+<main>
+<section class="wrap" style="padding-top:80px;padding-bottom:64px;display:flex;flex-direction:column;gap:32px">
+<span class="mono" style="color:var(--muted)">Case study 01 / 05 · Personal project</span>
+<h1 class="display" style="font-size:clamp(52px, 8.5vw, 136px)">QuickBite<br>Analytics Platform</h1>
+<p style="margin:0;max-width:760px;font-size:22px;color:var(--muted)">A working data platform that takes food-delivery events all the way to an AI assistant that answers manager questions in plain English.</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<a class="btn" href="https://quickbite-food-delivery-platform-gw7w8d9hngroxkysxtywxs.streamlit.app/">Live demo ↗</a>
+<a class="btn ghost" href="https://github.com/brahmanandmathpati/QuickBite-food-delivery-platform">View code ↗</a>
+</div>
+</section>
+
+<section class="wrap" aria-label="Cover">
+<div role="img" aria-label="Project cover: 500K orders, raw to mart" style="background:var(--inv-bg);color:var(--inv-text);padding:56px;display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;min-height:420px">
+<div style="display:flex;flex-direction:column;gap:8px">
+<span class="mono" style="opacity:.7">Orders processed</span>
+<span class="display" style="font-size:clamp(96px, 16vw, 240px)">500K</span>
+</div>
+<div class="mono" style="display:flex;flex-direction:column;gap:6px;text-align:right;opacity:.8"><span>raw → staging → mart</span><span>5M events · 50K users · 500 restaurants</span><span>3 tests · 2 safety layers</span></div>
+</div>
+</section>
+
+<section class="wrap" style="padding-top:48px" aria-label="Project facts">
+<div class="facts">
+<div class="fact"><span class="mono" style="color:var(--muted)">Role</span><span>Solo: data, ML &amp; AI</span></div>
+<div class="fact"><span class="mono" style="color:var(--muted)">Type</span><span>Personal project</span></div>
+<div class="fact"><span class="mono" style="color:var(--muted)">Stack</span><span>Python · DuckDB · Streamlit · Gemini · Docker</span></div>
+<div class="fact"><span class="mono" style="color:var(--muted)">Timeline</span><span>1–2 weeks</span></div>
+<div class="fact"><span class="mono" style="color:var(--muted)">Status</span><span>Live on Streamlit</span></div>
+</div>
+</section>
+
+<section class="wrap">
+<div class="block">
+<div><span class="mono" style="color:var(--muted)">01</span><h2 style="margin-top:12px">The problem</h2></div>
+<div style="display:flex;flex-direction:column;gap:16px;font-size:19px">
+<p style="margin:0">A food-delivery business produces huge, messy event data. Managers want simple answers ("which restaurants cancel most?") without waiting for an analyst, and the numbers must be trustworthy even when bad rows slip in.</p>
+</div>
+</div>
+
+<div class="block">
+<div><span class="mono" style="color:var(--muted)">02</span><h2 style="margin-top:12px">What I built</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));gap:24px">
+<div><strong>Data generator</strong><p style="margin:6px 0 0;color:var(--muted)">50K users, 500 restaurants, 500K orders and 5M events, with ~1% bad rows on purpose.</p></div>
+<div><strong>Tested pipeline</strong><p style="margin:6px 0 0;color:var(--muted)">raw → staging → mart in DuckDB. One command rebuilds everything; bad rows go to quarantine.</p></div>
+<div><strong>KPI dashboard</strong><p style="margin:6px 0 0;color:var(--muted)">10 SQL KPI queries in a Streamlit dashboard.</p></div>
+<div><strong>Cancellation model</strong><p style="margin:6px 0 0;color:var(--muted)">Logistic regression with balanced classes, judged on precision and recall, not accuracy.</p></div>
+<div><strong>Text-to-SQL assistant</strong><p style="margin:6px 0 0;color:var(--muted)">Gemini turns a question into SQL. Read-only by design, with a SELECT-only guard.</p></div>
+<div><strong>Alerts</strong><p style="margin:6px 0 0;color:var(--muted)">If a test fails, the pipeline stops, logs it and posts to Slack.</p></div>
+</div>
+</div>
+
+<div class="block">
+<div><span class="mono" style="color:var(--muted)">03</span><h2 style="margin-top:12px">How it works</h2></div>
+<div style="display:flex;flex-direction:column;gap:24px">
+<div class="flow" role="img" aria-label="Data flows from generator to raw, staging and mart, then to the dashboard, model and assistant">
+<div class="node"><div class="mono" style="color:var(--muted)">Source</div><div>Generator</div></div>
+<span class="arrow" aria-hidden="true">→</span>
+<div class="node"><div class="mono" style="color:var(--muted)">Layer 1</div><div>Raw</div></div>
+<span class="arrow" aria-hidden="true">→</span>
+<div class="node"><div class="mono" style="color:var(--muted)">Layer 2</div><div>Staging</div></div>
+<span class="arrow" aria-hidden="true">→</span>
+<div class="node"><div class="mono" style="color:var(--muted)">Layer 3</div><div>Mart</div></div>
+<span class="arrow" aria-hidden="true">→</span>
+<div class="node" style="background:var(--inv-bg);color:var(--inv-text);border-color:var(--inv-bg)"><div class="mono" style="opacity:.7">Outputs</div><div>Dashboard · Model · Assistant</div></div>
+</div>
+<p style="margin:0;color:var(--muted)">Bad rows (null users, negative prices) leave staging for an <span class="mono" style="font-size:13px">orders_quarantine</span> table, so the pipeline keeps running and every dropped row is accounted for.</p>
+</div>
+</div>
+
+<div class="block">
+<div><span class="mono" style="color:var(--muted)">04</span><h2 style="margin-top:12px">Results</h2></div>
+<div class="results">
+<div class="res"><div class="display" style="font-size:64px">1%</div><div class="mono" style="color:var(--muted);margin-top:10px">Bad rows caught &amp; quarantined</div></div>
+<div class="res"><div class="display" style="font-size:64px">3</div><div class="mono" style="color:var(--muted);margin-top:10px">Data tests that stop bad loads</div></div>
+<div class="res"><div class="display" style="font-size:64px">0</div><div class="mono" style="color:var(--muted);margin-top:10px">Writes possible from the AI</div></div>
+</div>
+</div>
+
+<div class="block">
+<div><span class="mono" style="color:var(--muted)">05</span><h2 style="margin-top:12px">What I'd do next</h2></div>
+<div style="display:flex;flex-direction:column;gap:12px;font-size:19px">
+<p style="margin:0">Run it on real business data instead of synthetic data, add richer features to the cancellation model, and teach the assistant to ask back when a question is vague.</p>
+</div>
+</div>
+</section>
+
+<section style="border-top:1px solid var(--line);padding:96px 0">
+<div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:40px">
+<div style="display:flex;flex-direction:column;gap:16px">
+<span class="mono" style="color:var(--muted)">Next project · 02 / 05</span>
+<a href="index.html#work" class="display" style="font-size:clamp(44px, 6vw, 88px);text-decoration:none">ShopAssist →</a>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+<span style="color:var(--muted)">Need something like this for your data?</span>
+<a class="btn" href="index.html#contact">Send a project brief →</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer style="border-top:1px solid var(--line);padding:32px 0">
+<div class="wrap mono" style="color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px"><span>© 2026 Brahmanand Mathpati</span><span>Freelance AI &amp; Data Developer</span></div>
+</footer>
+</div>
+
+<script src="js/work.js"></script>
+</body>
+</html>
