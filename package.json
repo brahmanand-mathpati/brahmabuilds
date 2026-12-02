@@ -1,0 +1,9 @@
+{
+  "name": "brahmabuilds-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio and case-study site for BrahmaBuilds (Brahmanand Mathpati)",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . -l 3000"
+  }
+}
