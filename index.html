@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrahmaBuilds — Brahmanand Mathpati</title>
+<meta name="description" content="BrahmaBuilds — AI & data studio by Brahmanand Mathpati. Dashboards, prediction models and AI agents, from messy data to systems that run in production.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<div class="pf" data-theme="dark" id="pf">
+
+<div class="loader" id="loader" aria-hidden="true">
+<span class="brand" style="font-size:22px">brahma<span class="cy">builds</span></span><span class="mono" style="color:var(--muted)">Initialising</span>
+<span style="font-size:72px;font-weight:500;letter-spacing:-.04em" id="loaderPct">0<span class="cy">%</span></span>
+<div class="bar"><i id="loaderBar"></i></div>
+</div>
+
+<div class="cur" id="cur" aria-hidden="true"><span id="curLabel"></span></div>
+
+<header class="nav">
+<div class="wrap nav-in">
+<a href="#top" class="logo" aria-label="BrahmaBuilds home"><svg class="mark" width="30" height="30" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="3" style="stroke:var(--cy)" stroke-width="1.5"></rect><path d="M13 9v22M13 9h10v11M13 20h12v11H13M23 20H13" style="stroke:var(--text)" stroke-width="1.6" stroke-linejoin="round"></path><circle cx="13" cy="9" r="2.2" style="fill:var(--cy)"></circle><circle cx="25" cy="20" r="2.2" style="fill:var(--cy)"></circle><circle cx="23" cy="9" r="2.2" style="fill:var(--cy)"></circle><circle cx="25" cy="31" r="2.2" style="fill:var(--cy)"></circle><circle cx="13" cy="20" r="2.6" style="fill:var(--text)"></circle></svg><span class="wm">brahma<span class="cy">builds</span></span></a>
+<nav class="navlinks" aria-label="Main">
+<a class="hm" href="#work">Work</a>
+<a class="hm" href="#services">Services</a>
+<a class="hm" href="#approach">Approach</a>
+<a class="hm" href="#about">About</a>
+<a class="btn hm" href="#contact" style="min-height:42px;padding:0 20px;font-size:15px">Start a project <span class="ar">→</span></a>
+<button type="button" class="tgl" id="themeToggle" aria-label="Switch to light mode"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"></path></svg></button>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<section class="hero" id="heroSection">
+<div class="grid-bg" style="position:absolute;inset:0" aria-hidden="true"></div>
+<canvas id="heroCanvas" aria-hidden="true"></canvas>
+<div class="wrap hero-in">
+<div style="display:flex;flex-direction:column;gap:36px">
+<span class="mono eyebrow fade" style="animation-delay:1.8s">BrahmaBuilds · AI &amp; data studio by Brahmanand Mathpati</span>
+<h1 class="h1">
+<span class="wd"><span style="animation-delay:1.85s">Raw data in.</span></span><br>
+<span class="wd" style="padding-left:1.2em"><span class="cy" style="animation-delay:1.97s">Working AI</span></span><br>
+<span class="wd" style="padding-left:3.2em"><span style="animation-delay:2.09s">out.</span></span>
+</h1>
+<p class="fade" style="margin:0;max-width:580px;font-size:20px;color:var(--muted);animation-delay:2.2s">I design and build dashboards, prediction models and AI agents for growing businesses, from messy data to systems that run in production.</p>
+<div class="fade" style="display:flex;flex-wrap:wrap;gap:14px;animation-delay:2.3s">
+<a class="btn solid" href="#contact">Send a project brief <span class="ar">→</span></a>
+<a class="btn" href="#work">See the work</a>
+</div>
+<div class="fade" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;animation-delay:2.4s">
+<span class="mono" style="color:var(--muted);display:inline-flex;gap:10px;align-items:center"><span class="dot"></span>Available · part-time · Hyderabad → Remote</span>
+<a href="#capabilities" class="mono scroll"><i></i>Scroll</a>
+</div>
+</div>
+<figure class="frame fade" style="margin:0;animation-delay:1.8s">
+<span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+<div class="emb" role="img" aria-label="BrahmaBuilds logo: a B built from connected nodes inside a square block">
+<svg viewBox="0 0 200 200" fill="none" aria-hidden="true">
+<circle class="spin" cx="100" cy="100" r="98" style="stroke:var(--line)" stroke-width="1" stroke-dasharray="2 6"></circle>
+<circle class="spin rev" cx="100" cy="100" r="88" style="stroke:var(--cy)" stroke-width="1" stroke-dasharray="40 220" opacity="0.7"></circle>
+<rect class="draw" x="30" y="30" width="140" height="140" rx="10" style="stroke:var(--cy)" stroke-width="1.6"></rect>
+<path class="draw" d="M70 58v84M70 58h46v42M70 100h54v42H70M116 100H70" style="stroke:var(--text)" stroke-width="2" stroke-linejoin="round"></path>
+<circle class="pulse" cx="70" cy="58" r="6" style="fill:var(--cy)"></circle>
+<circle class="pulse" cx="116" cy="58" r="6" style="fill:var(--cy);animation-delay:.6s"></circle>
+<circle class="pulse" cx="124" cy="100" r="6" style="fill:var(--cy);animation-delay:1.2s"></circle>
+<circle class="pulse" cx="124" cy="142" r="6" style="fill:var(--cy);animation-delay:1.8s"></circle>
+<circle cx="70" cy="100" r="8" style="fill:var(--text)"></circle>
+</svg>
+<div class="scan"></div>
+</div>
+<figcaption class="mono hud"><span class="brand" style="font-size:13px">brahma<span class="cy">builds</span></span><span class="cy">Data in · AI out</span></figcaption>
+</figure>
+</div>
+<div class="wrap" style="position:relative;margin-top:96px">
+<div class="stats fade" style="animation-delay:2.5s">
+<div class="stat"><div class="n" id="statC1">0</div><div class="mono" style="color:var(--muted);margin-top:12px">Projects shipped</div></div>
+<div class="stat"><div class="n" id="statC2">0<span class="cy">K</span></div><div class="mono" style="color:var(--muted);margin-top:12px">Orders modelled</div></div>
+<div class="stat"><div class="n" id="statC3">0</div><div class="mono" style="color:var(--muted);margin-top:12px">Live apps</div></div>
+<div class="stat"><div class="n" id="statC4">0</div><div class="mono" style="color:var(--muted);margin-top:12px">Cloud &amp; AI certs</div></div>
+</div>
+</div>
+</section>
+
+<section id="capabilities" class="sec">
+<div class="wrap">
+<div id="services" class="sec-head">
+<span class="mono eyebrow">Capabilities</span>
+<h2 class="h2 rv">Eight services.<br>One outcome: <span class="cy">better decisions.</span></h2>
+</div>
+<div class="caps">
+<div class="cap rv"><span class="mono cy">01</span><h3>Data cleaning &amp; analysis</h3><p style="margin:0;color:var(--muted)">Messy Excel or CSV turned into clean data and clear, written findings.</p><div class="price mono"><span>From ₹5,000 / $100</span><span>3–5 days</span></div></div>
+<div class="cap rv"><span class="mono cy">02</span><h3>Dashboards &amp; BI reports</h3><p style="margin:0;color:var(--muted)">Power BI or Streamlit dashboards your team will actually open every morning.</p><div class="price mono"><span>From ₹5,000 / $100</span><span>5–7 days</span></div></div>
+<div class="cap rv"><span class="mono cy">03</span><h3>SQL &amp; database work</h3><p style="margin:0;color:var(--muted)">Queries, KPI reports and database setup, documented and repeatable.</p><div class="price mono"><span>From ₹5,000 / $100</span><span>2–4 days</span></div></div>
+<div class="cap rv"><span class="mono cy">04</span><h3>Prediction models</h3><p style="margin:0;color:var(--muted)">Churn, fraud, risk scoring and demand forecasts, judged on honest metrics.</p><div class="price mono"><span>From ₹12,000 / $200</span><span>1–2 weeks</span></div></div>
+<div class="cap rv"><span class="mono cy">05</span><h3>Computer vision &amp; NLP</h3><p style="margin:0;color:var(--muted)">Object detection, text classification and document extraction.</p><div class="price mono"><span>From ₹12,000 / $200</span><span>2–3 weeks</span></div></div>
+<div class="cap rv"><span class="mono cy">06</span><h3>AI chatbots &amp; RAG</h3><p style="margin:0;color:var(--muted)">A chatbot that answers from your own documents, and says when it doesn't know.</p><div class="price mono"><span>From ₹20,000 / $350</span><span>1–2 weeks</span></div></div>
+<div class="cap rv"><span class="mono cy">07</span><h3>AI agents &amp; automation</h3><p style="margin:0;color:var(--muted)">Multi-step AI workers that use your tools and clear the slow loops.</p><div class="price mono"><span>From ₹20,000 / $350</span><span>2–3 weeks</span></div></div>
+<div class="cap rv"><span class="mono cy">08</span><h3>Deployment &amp; MLOps</h3><p style="margin:0;color:var(--muted)">Your model online as an API or app, Dockerised and handed over.</p><div class="price mono"><span>From ₹20,000 / $350</span><span>3–7 days</span></div></div>
+</div>
+<p class="rv" style="margin:32px 0 0;color:var(--muted)">Every project includes source code, a handover doc, 1 revision and 7 days of support. Not offered: full websites or apps, academic assignments, data entry, 24/7 support.</p>
+</div>
+</section>
+
+<section id="work" class="sec">
+<div class="wrap">
+<div class="sec-head">
+<span class="mono eyebrow">Selected work · 05</span>
+<h2 class="h2 rv">Systems built end to end,<br>not <span class="cy">demos.</span></h2>
+</div>
+<div style="border-bottom:1px solid var(--line)">
+<a class="proj rv" href="work-quickbite.html"><span class="mono cy">01 / 05</span><span class="t">QuickBite Analytics</span><span class="pd" style="color:var(--muted)">500K orders from raw events to a tested warehouse, KPI dashboard, cancellation model and a read-only AI assistant.</span><span class="ps mono" style="display:flex;flex-wrap:wrap;gap:6px"><span class="chip">Pipeline</span><span class="chip">ML</span><span class="chip">Live</span></span><span class="ar" aria-hidden="true">→</span></a>
+<div class="proj rv soon"><span class="mono cy">02 / 05</span><span class="t">ShopAssist</span><span class="pd" style="color:var(--muted)">An order-support AI agent with tools, per-session memory, a defended prompt and streamed answers.</span><span class="ps mono" style="display:flex;flex-wrap:wrap;gap:6px"><span class="chip">Agent</span><span class="chip">LangChain</span></span><span class="mono soon-tag">Coming soon</span></div>
+<div class="proj rv soon"><span class="mono cy">03 / 05</span><span class="t">TeleConnect Churn</span><span class="pd" style="color:var(--muted)">7,000 messy customer records cleaned. 17% of customers turned out to drive 35% of churn.</span><span class="ps mono" style="display:flex;flex-wrap:wrap;gap:6px"><span class="chip">Analysis</span><span class="chip">Stats</span></span><span class="mono soon-tag">Coming soon</span></div>
+<div class="proj rv soon"><span class="mono cy">04 / 05</span><span class="t">EduPro Learner Analytics</span><span class="pd" style="color:var(--muted)">An interactive learner-demographics dashboard with filters and roster export. Internship, Unified Mentor.</span><span class="ps mono" style="display:flex;flex-wrap:wrap;gap:6px"><span class="chip">Dashboard</span><span class="chip">Internship</span></span><span class="mono soon-tag">Coming soon</span></div>
+<div class="proj rv soon"><span class="mono cy">05 / 05</span><span class="t">Care Load Analytics</span><span class="pd" style="color:var(--muted)">Public HHS data turned into a capacity monitor with backtested 30/60/90-day forecasts.</span><span class="ps mono" style="display:flex;flex-wrap:wrap;gap:6px"><span class="chip">Forecast</span><span class="chip">Live</span></span><span class="mono soon-tag">Coming soon</span></div>
+</div>
+<a class="rv" href="https://github.com/brahmanand-mathpati/video-transcription-app" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:48px;padding:28px 32px;border:1px dashed var(--line)">
+<span><span class="mono" style="color:var(--muted)">Side project</span><span style="display:block;font-size:24px;font-weight:500;margin-top:6px">Video Transcription App: videos up to 2 hours to text, offline and free.</span></span>
+<span class="mono cy">GitHub ↗</span>
+</a>
+</div>
+</section>
+
+<section id="approach" class="sec">
+<div class="wrap">
+<div class="sec-head">
+<span class="mono eyebrow">Approach</span>
+<h2 class="h2 rv">I don't ship notebooks.<br>I ship <span class="cy">systems that stay.</span></h2>
+</div>
+<p class="rv" id="approachWords" style="margin:0 0 96px;max-width:980px;font-size:clamp(22px, 2.2vw, 32px);line-height:1.35;letter-spacing:-.01em"></p>
+<div class="steps">
+<div class="step rv"><span class="mono cy">01</span><h3>Discover</h3><p style="margin:0;color:var(--muted);font-size:15px">The business question, the data you have, and what "done" means.</p></div>
+<div class="step rv"><span class="mono cy">02</span><h3>Audit the data</h3><p style="margin:0;color:var(--muted);font-size:15px">Every column checked, every problem logged and fixed first.</p></div>
+<div class="step rv"><span class="mono cy">03</span><h3>Prototype</h3><p style="margin:0;color:var(--muted);font-size:15px">A first version in days, so you see real output early.</p></div>
+<div class="step rv"><span class="mono cy">04</span><h3>Build &amp; test</h3><p style="margin:0;color:var(--muted);font-size:15px">Production-style code with tests, so bad data can't break it silently.</p></div>
+<div class="step rv"><span class="mono cy">05</span><h3>Deploy &amp; hand over</h3><p style="margin:0;color:var(--muted);font-size:15px">Live app or API, handover doc, 1 revision, 7 days of support.</p></div>
+</div>
+<div class="rv" style="margin-top:96px;display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));border:1px solid var(--line)">
+<div style="padding:36px;border-right:1px solid var(--line)"><span class="mono cy">Proof · TeleConnect</span><p style="margin:16px 0 0;font-size:26px;font-weight:500;letter-spacing:-.02em;line-height:1.2">7 data problems fixed. One segment found behind 35% of churn.</p></div>
+<div style="padding:36px;color:var(--muted)">7,085 raw rows with 85 duplicates, "churned" spelled six ways and prices stored as text. Every fix was logged. Result: new month-to-month customers, 17% of the base, make up 34.9% of all churn, so that's where the retention budget should go.</div>
+</div>
+</div>
+</section>
+
+<section id="about" class="sec">
+<div class="wrap about">
+<div>
+<span class="mono eyebrow">About</span>
+<h2 class="h2 rv" style="margin:28px 0 32px">Student who ships. Teacher who builds.</h2>
+<p class="rv" style="margin:0 0 20px;font-size:19px">I'm Brahmanand, the developer behind BrahmaBuilds. I'm a final-year B.Tech CSE student and a Core Team Member of the AWS Cloud Club, where I help run cloud and AI workshops for students.</p>
+<p class="rv" style="margin:0 0 36px;color:var(--muted)">I start from the business question, then answer it with data and AI. I was a Data Analyst intern at Unified Mentor in 2026, and now freelance part-time on Fiverr and Contra.</p>
+<div class="pills rv"><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">Power BI</span><span class="pill">Machine Learning</span><span class="pill">Deep Learning</span><span class="pill">NLP</span><span class="pill">RAG</span><span class="pill">AI Agents</span><span class="pill">LangChain</span><span class="pill">FastAPI</span><span class="pill">Docker</span><span class="pill">AWS</span></div>
+</div>
+<div class="rv">
+<figure class="frame" style="margin:0 0 40px"><span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span><div class="photo"><img src="assets/portrait.jpg" alt="Brahmanand Mathpati in a dark blazer, black-and-white portrait"><div class="scan"></div></div><figcaption class="mono hud"><span>Brahmanand Mathpati</span><span class="cy">Hyderabad, India</span></figcaption></figure>
+<div class="xp"><span class="mono" style="color:var(--muted)">2026 — Now</span><div><strong style="font-weight:500">Freelance AI &amp; Data Developer</strong><div style="color:var(--muted)">Fiverr · Contra</div></div></div>
+<div class="xp"><span class="mono" style="color:var(--muted)">May — Aug 2026</span><div><strong style="font-weight:500">Data Analyst Intern</strong><div style="color:var(--muted)">Unified Mentor · built EduPro Learner Analytics</div></div></div>
+<div class="xp"><span class="mono" style="color:var(--muted)">2025 — 2027</span><div><strong style="font-weight:500">Core Team Member, AWS Cloud Club</strong><div style="color:var(--muted)">Cloud &amp; AI workshops for students</div></div></div>
+<div class="xp"><span class="mono" style="color:var(--muted)">2023 — 2027</span><div><strong style="font-weight:500">B.Tech CSE</strong><div style="color:var(--muted)">MBES College of Engineering, Ambajogai · CGPA 7.0</div></div></div>
+<div class="xp" style="border-bottom:1px solid var(--line)"><span class="mono" style="color:var(--muted)">Certified</span><div><strong style="font-weight:500">AWS AI Practitioner · AWS Cloud Practitioner · OCI AI Foundations</strong></div></div>
+<a class="btn" href="https://drive.google.com/file/d/15UUsII8j90p6WQjJ61ltmrIxXWGv72Xg/view" style="margin-top:32px">Download resume <span class="ar">↓</span></a>
+</div>
+</div>
+</section>
+
+<section aria-label="Tools I work with" style="padding:0">
+<div class="wrap" style="display:flex;justify-content:flex-end;padding-top:24px;padding-bottom:14px"><button type="button" class="mono" id="marqToggle" style="background:transparent;border:1px solid var(--line);color:var(--text);border-radius:99px;min-height:40px;padding:0 18px;cursor:pointer">Pause</button></div>
+<div class="marq" id="marq" data-paused="false">
+<div class="mtrack" style="font-size:clamp(26px, 3vw, 44px);font-weight:500;letter-spacing:-.02em;color:var(--muted)">
+<span>Python</span><span class="cy">◆</span><span>SQL</span><span class="cy">◆</span><span>Power BI</span><span class="cy">◆</span><span>DuckDB</span><span class="cy">◆</span><span>Streamlit</span><span class="cy">◆</span><span>LangChain</span><span class="cy">◆</span><span>FastAPI</span><span class="cy">◆</span><span>Docker</span><span class="cy">◆</span><span>AWS</span><span class="cy">◆</span><span>Gemini</span><span class="cy">◆</span>
+<span aria-hidden="true">Python</span><span class="cy" aria-hidden="true">◆</span><span aria-hidden="true">SQL</span><span class="cy" aria-hidden="true">◆</span><span aria-hidden="true">Power BI</span><span class="cy" aria-hidden="true">◆</span><span aria-hidden="true">DuckDB</span><span class="cy" aria-hidden="true">◆</span><span aria-hidden="true">Streamlit</span><span class="cy" aria-hidden="true">◆</span><span aria-hidden="true">LangChain</span><span class="cy" aria-hidden="true">◆</span><span aria-hidden="true">FastAPI</span><span class="cy" aria-hidden="true">◆</span><span aria-hidden="true">Docker</span><span class="cy" aria-hidden="true">◆</span><span aria-hidden="true">AWS</span><span class="cy" aria-hidden="true">◆</span><span aria-hidden="true">Gemini</span><span class="cy" aria-hidden="true">◆</span>
+</div>
+</div>
+</section>
+
+<section id="contact" style="padding:150px 0">
+<div class="wrap">
+<div class="cta">
+<span class="mono eyebrow">Contact</span>
+<h2 class="rv" style="margin:28px 0 24px;font-size:clamp(48px, 7vw, 112px);font-weight:500;letter-spacing:-.045em;line-height:.96;position:relative">Ready to turn your data<br>into <span class="cy">decisions?</span></h2>
+<p class="rv" style="margin:0 0 40px;max-width:640px;color:var(--muted);font-size:19px;position:relative">Tell me where your business loses time or guesses, and I'll show you what data and AI can do about it.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;position:relative"><a class="btn solid" href="https://mail.google.com/mail/?view=cm&fs=1&to=brahmanandmathpati10@gmail.com&su=Project%20enquiry" target="_blank" rel="noopener">brahmanandmathpati10@gmail.com <span class="ar">↗</span></a><a class="btn" href="https://wa.me/916363725285">WhatsApp <span class="ar">↗</span></a></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));gap:72px;margin-top:96px;position:relative">
+<form class="form" aria-label="Project brief" id="briefForm">
+<div class="f full"><span class="mono cy">Send a project brief</span></div>
+<div class="f"><label for="f-name">Name</label><input id="f-name" type="text" placeholder="Your name"></div>
+<div class="f"><label for="f-email">Email</label><input id="f-email" type="email" placeholder="you@company.com"></div>
+<div class="f"><label for="f-company">Company (optional)</label><input id="f-company" type="text"></div>
+<div class="f"><label for="f-wa">WhatsApp (optional)</label><input id="f-wa" type="tel" placeholder="+91 / +1"></div>
+<div class="f"><label for="f-service">Service</label><select id="f-service"><option>Choose a service</option><option>Data cleaning &amp; analysis</option><option>Dashboards &amp; BI reports</option><option>SQL &amp; database work</option><option>Prediction models</option><option>Computer vision &amp; NLP</option><option>AI chatbots &amp; RAG</option><option>AI agents &amp; automation</option><option>Deployment &amp; MLOps</option><option>Not sure yet</option></select></div>
+<div class="f"><label for="f-budget">Budget</label><select id="f-budget"><option>Choose a range</option><option>₹5,000 – ₹25,000</option><option>$100 – $500</option><option>More than that</option><option>Not sure yet</option></select></div>
+<div class="f full"><label for="f-time">Timeline</label><select id="f-time"><option>When do you need it?</option><option>As soon as possible</option><option>1–2 weeks</option><option>About a month</option><option>Flexible</option></select></div>
+<div class="f full"><label for="f-msg">About the project</label><textarea id="f-msg" rows="4" placeholder="What's the problem, and what data do you have?"></textarea></div>
+<div class="f full" style="flex-direction:row;align-items:center;gap:20px;flex-wrap:wrap"><button type="submit" class="btn solid">Send brief <span class="ar">→</span></button><span class="mono" style="color:var(--muted)">Reply within 24 hours</span></div>
+</form>
+<div class="links" style="align-self:end">
+<a href="https://www.fiverr.com/users/brahmanandm/">Fiverr <span class="mono" style="color:var(--muted)">↗</span></a>
+<a href="https://contra.com/brahmanand_mathpati_cw5kb3wk/work">Contra <span class="mono" style="color:var(--muted)">↗</span></a>
+<a href="https://www.linkedin.com/in/brahmanand-mathpati-b7a0a6334/">LinkedIn <span class="mono" style="color:var(--muted)">↗</span></a>
+<a href="https://github.com/brahmanand-mathpati">GitHub <span class="mono" style="color:var(--muted)">↗</span></a>
+<a href="https://wa.me/916363725285" style="border-bottom:1px solid var(--line)">WhatsApp <span class="mono" style="color:var(--muted)">+91 63637 25285 ↗</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer id="personal" style="border-top:1px solid var(--line);padding:48px 0 36px">
+<div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;align-items:flex-end">
+<div style="display:flex;flex-direction:column;gap:12px"><a href="#top" class="logo" aria-label="BrahmaBuilds home"><svg class="mark" width="26" height="26" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="3" style="stroke:var(--cy)" stroke-width="1.5"></rect><path d="M13 9v22M13 9h10v11M13 20h12v11H13M23 20H13" style="stroke:var(--text)" stroke-width="1.6" stroke-linejoin="round"></path><circle cx="13" cy="9" r="2.2" style="fill:var(--cy)"></circle><circle cx="25" cy="20" r="2.2" style="fill:var(--cy)"></circle><circle cx="23" cy="9" r="2.2" style="fill:var(--cy)"></circle><circle cx="25" cy="31" r="2.2" style="fill:var(--cy)"></circle><circle cx="13" cy="20" r="2.6" style="fill:var(--text)"></circle></svg><span class="wm">brahma<span class="cy">builds</span></span></a><div style="display:flex;flex-wrap:wrap;gap:22px;color:var(--muted)"><span class="mono">Personal:</span><a href="#personal">Learning log</a><a href="#personal">Notes</a><a href="#personal">Uses</a><a href="#personal">Playground</a><a href="https://github.com/brahmanandmathpati">Personal GitHub ↗</a></div></div>
+<div style="display:flex;flex-direction:column;gap:6px;min-width:300px"><label for="f-news" class="mono" style="color:var(--muted)">Notes in your inbox</label><div style="display:flex;gap:12px;align-items:flex-end"><input id="f-news" type="email" placeholder="you@email.com" style="flex:1;min-width:0"><button type="button" class="btn" style="min-height:46px;padding:0 20px">Subscribe</button></div></div>
+</div>
+<div class="wrap mono" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--muted);margin-top:40px"><span>© 2026 BrahmaBuilds · Brahmanand Mathpati · Hyderabad, India</span><a href="#top">Back to top ↑</a></div>
+</footer>
+</div>
+
+<script src="js/home.js"></script>
+</body>
+</html>
