@@ -1,0 +1,27 @@
+*{margin:0;padding:0}
+.pf{--bg:#04080C;--surface:#0A1117;--line:#1B2127;--text:#EAF2F6;--muted:#93A6B2;--inv-bg:#64C9D7;--inv-text:#04080C;background:var(--bg);color:var(--text);font-family:"Space Grotesk",system-ui,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+.pf[data-theme="light"]{--bg:#EEF3F5;--surface:#FFFFFF;--line:#CBD6DC;--text:#04080C;--muted:#4A5A64;--inv-bg:#04080C;--inv-text:#64C9D7}
+.pf *{box-sizing:border-box}
+.pf a{color:var(--text);text-decoration-color:var(--muted);text-underline-offset:4px}
+.pf a:hover{text-decoration-color:var(--text)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 48px}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.display{font-family:"Space Grotesk",sans-serif;font-weight:500;letter-spacing:-.045em;line-height:.95;margin:0}
+.facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fact{padding:24px 24px 24px 0;display:flex;flex-direction:column;gap:8px}
+.block{display:grid;grid-template-columns:240px minmax(0,1fr);gap:48px;padding:80px 0;border-top:1px solid var(--line)}
+.block h2{font-family:"Space Grotesk",sans-serif;font-weight:500;letter-spacing:-.03em;font-size:34px;margin:0;line-height:1.05}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.node{border:1px solid var(--line);background:var(--surface);padding:16px 20px;min-width:140px}
+.results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.res{padding:32px 32px 32px 0;border-bottom:1px solid var(--line)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 28px;background:var(--inv-bg);color:var(--inv-text) !important;font-weight:600;font-size:16px;text-decoration:none !important;border-radius:999px}
+.btn.ghost{background:transparent;color:var(--text) !important;border:1px solid var(--line)}
+@media (max-width:900px){
+.wrap{padding:0 20px}
+.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.block{grid-template-columns:minmax(0,1fr);gap:20px;padding:56px 0}
+.results{grid-template-columns:minmax(0,1fr)}
+.flow .arrow{transform:rotate(90deg)}
+.flow{flex-direction:column;align-items:stretch}
+}
